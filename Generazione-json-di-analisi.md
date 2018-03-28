@@ -3,7 +3,7 @@ Lista di tutte le risorse weblogic per le quali generare le alberature mBean in 
 - Generazione Cluster Weblogic
 - Generazione Managed Server
 - Generazione Cluster Coherence
--OK- Generazione datasource jdbc
+- Generazione datasource jdbc --> COMPLETED
 - Generazione jms server
 - Generazione jms module
 - Generazione jms Subdeployment
