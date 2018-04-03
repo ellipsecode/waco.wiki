@@ -1,8 +1,8 @@
 Lista di tutte le risorse weblogic per le quali generare le alberature mBean in formato json per poter poi sviluppare un Parser generalizzato.
 
-- Generazione Cluster Weblogic --> S
-- Generazione Managed Server --> S
-- Generazione Cluster Coherence --> S
+- Generazione Cluster Weblogic --> COMPLETED  (to verify)
+- Generazione Managed Server --> COMPLETED (to verify)
+- Generazione Cluster Coherence --> COMPLETED (to verify)
 - Generazione datasource jdbc --> COMPLETED
 - Generazione jms server --> A
 - Generazione jms module --> A
@@ -11,7 +11,7 @@ Lista di tutte le risorse weblogic per le quali generare le alberature mBean in 
 - Generazione jms Queue --> A
 - Generazione jms Uniform Distributed Queue -->
 - Generazione jms Replicate Distributed Topic -->
-- Generazione jms Foreign Server --> S
-- Generazione jms Foreign Connection Factory --> S
-- Generazione jms Foreign Destination --> S
+- Generazione jms Foreign Server --> COMPLETED
+- Generazione jms Foreign Connection Factory --> COMPLETED
+- Generazione jms Foreign Destination --> COMPLETED
 - Configurazione per singleton cluster --> S
