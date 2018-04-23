@@ -1,7 +1,7 @@
 Lista di tutte le risorse weblogic per le quali generare le alberature mBean in formato json per poter poi sviluppare un Parser generalizzato.
 
-- Generazione Cluster Weblogic --> COMPLETED  (to verify)
-- Generazione Managed Server --> COMPLETED (to verify)
+- Generazione Cluster Weblogic --> COMPLETED & IMPLEMENTED
+- Generazione Managed Server --> COMPLETED & IMPLEMENTED
 - Generazione Cluster Coherence --> COMPLETED (to verify)
 - Generazione datasource jdbc --> COMPLETED
 - Generazione jms server --> A
